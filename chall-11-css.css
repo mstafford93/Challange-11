@@ -235,3 +235,11 @@ footer h5 {
 footer i {
     margin-right: 0.5rem;
 }
+
+.copyright-footer {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(56, 56, 56);
+    color: lightgrey;
+    text-transform: uppercase;
+}
